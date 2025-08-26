@@ -1,0 +1,7 @@
+C:\Users\User\source\repos\QUEUES\QUEUES\bin\Debug\QUEUES.exe.config
+C:\Users\User\source\repos\QUEUES\QUEUES\bin\Debug\QUEUES.exe
+C:\Users\User\source\repos\QUEUES\QUEUES\bin\Debug\QUEUES.pdb
+C:\Users\User\source\repos\QUEUES\QUEUES\obj\Debug\QUEUES.csproj.AssemblyReference.cache
+C:\Users\User\source\repos\QUEUES\QUEUES\obj\Debug\QUEUES.csproj.CoreCompileInputs.cache
+C:\Users\User\source\repos\QUEUES\QUEUES\obj\Debug\QUEUES.exe
+C:\Users\User\source\repos\QUEUES\QUEUES\obj\Debug\QUEUES.pdb
